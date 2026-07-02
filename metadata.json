@@ -1,0 +1,6 @@
+{
+  "name": "AgriVision IA",
+  "description": "Solution Agritech innovante combinant drones et IA (Computer Vision) pour l'analyse des cultures et l'optimisation des rendements agricoles au Cameroun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
